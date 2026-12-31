@@ -1,0 +1,32 @@
+name: Commodity reader - archive licensed public-domain PDFs
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/commodity-reader-assets.yml'
+      - 'commodity-reader/sync_resources.py'
+permissions:
+  contents: write
+concurrency:
+  group: commodity-reader-assets
+  cancel-in-progress: false
+jobs:
+  archive:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - name: Validate toolchain
+        run: |
+          command -v pdfinfo >/dev/null || (sudo apt-get update && sudo apt-get install -y poppler-utils)
+      - name: Download and validate authorized assets only
+        run: python3 commodity-reader/sync_resources.py
+      - name: Commit verified PDF and manifest only
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -- commodity-reader/assets/reminiscences-of-a-stock-operator-1923-en.pdf commodity-reader/assets/manifest.json
+          if git diff --cached --quiet; then exit 0; fi
+          git commit -m "Archive verified 1923 public-domain commodity reader asset"
+          git push origin HEAD:main
