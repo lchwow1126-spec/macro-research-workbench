@@ -1,0 +1,1205 @@
+{
+  "updated": "2027-01-01",
+  "origin": "https://x.com/CRUDEOIL231/status/2137981093131489309",
+  "books": [
+    {
+      "id": 1,
+      "en": "The World for Sale",
+      "author": "Javier Blas / Jack Farchy",
+      "origin": "正文",
+      "originalStatus": "书目",
+      "cat": "实物贸易",
+      "links": [
+        {
+          "label": "书目／购买入口",
+          "url": "https://www.penguin.co.uk/books/440353/the-world-for-sale-by-javier-blas-and-jack-farchy/9781473572188"
+        },
+        {
+          "label": "图书馆检索",
+          "url": "https://search.worldcat.org/search?q=The%20World%20for%20Sale%20Javier%20Blas%20%2F%20Jack%20Farchy"
+        }
+      ],
+      "title": "交易的世界",
+      "cn": "电子书",
+      "cnLinks": [
+        {
+          "url": "https://read.douban.com/ebook/406469956/",
+          "label": "中文数字阅读 / 书目 1"
+        }
+      ],
+      "pdf": [],
+      "webFull": false
+    },
+    {
+      "id": 2,
+      "en": "Oil 101",
+      "author": "Morgan Downey",
+      "origin": "正文",
+      "originalStatus": "免费网页全文",
+      "cat": "石油与能源",
+      "links": [
+        {
+          "label": "免费网页全文入口",
+          "url": "https://oil101.morgandowney.com/"
+        },
+        {
+          "label": "作者第一版 PDF 获取说明",
+          "url": "https://morgandowney.com/books"
+        },
+        {
+          "label": "图书馆检索",
+          "url": "https://search.worldcat.org/search?q=Oil%20101%20Morgan%20Downey"
+        }
+      ],
+      "title": "石油市场入门",
+      "cn": "未核实",
+      "cnLinks": [],
+      "pdf": [],
+      "webFull": true
+    },
+    {
+      "id": 3,
+      "en": "The New Map: Energy, Climate, and the Clash of Nations",
+      "author": "Daniel Yergin",
+      "origin": "正文",
+      "originalStatus": "书目",
+      "cat": "产业史与地缘",
+      "links": [
+        {
+          "label": "书目／购买入口",
+          "url": "https://www.penguinrandomhouse.com/books/317939/the-new-map-by-daniel-yergin/"
+        },
+        {
+          "label": "图书馆检索",
+          "url": "https://search.worldcat.org/search?q=The%20New%20Map%3A%20Energy%2C%20Climate%2C%20and%20the%20Clash%20of%20Nations%20Daniel%20Yergin"
+        }
+      ],
+      "title": "能源新版图",
+      "cn": "已出版",
+      "cnLinks": [
+        {
+          "url": "https://opac.lib.uibe.edu.cn/opac/book/9615177800af542bb9e3d2a9bd351d19",
+          "label": "中文版书目 1"
+        }
+      ],
+      "pdf": [],
+      "webFull": false
+    },
+    {
+      "id": 4,
+      "en": "The Prize: The Epic Quest for Oil, Money & Power",
+      "author": "Daniel Yergin",
+      "origin": "正文",
+      "originalStatus": "书目",
+      "cat": "产业史与地缘",
+      "links": [
+        {
+          "label": "书目／购买入口",
+          "url": "https://www.simonandschuster.net/books/The-Prize/Daniel-Yergin/9781439110126"
+        },
+        {
+          "label": "图书馆检索",
+          "url": "https://search.worldcat.org/search?q=The%20Prize%3A%20The%20Epic%20Quest%20for%20Oil%2C%20Money%20%26%20Power%20Daniel%20Yergin"
+        }
+      ],
+      "title": "奖赏：石油、金钱与权力全球大博弈",
+      "cn": "已出版",
+      "cnLinks": [
+        {
+          "url": "https://opac.uibe.edu.cn/opac/book/12b1cb9ed08cb77ec6b0f3e51520bf40",
+          "label": "中文版书目 1"
+        },
+        {
+          "url": "https://opac.lib.uibe.edu.cn/opac/book/6ac196e2c6f712d2be492e0af30e6737",
+          "label": "中文版书目 2"
+        }
+      ],
+      "pdf": [],
+      "webFull": false
+    },
+    {
+      "id": 5,
+      "en": "The King of Oil: The Secret Lives of Marc Rich",
+      "author": "Daniel Ammann",
+      "origin": "正文",
+      "originalStatus": "书目",
+      "cat": "实物贸易",
+      "links": [
+        {
+          "label": "书目／购买入口",
+          "url": "https://us.macmillan.com/books/9780312650681/thekingofoil/"
+        },
+        {
+          "label": "图书馆检索",
+          "url": "https://search.worldcat.org/search?q=The%20King%20of%20Oil%3A%20The%20Secret%20Lives%20of%20Marc%20Rich%20Daniel%20Ammann"
+        }
+      ],
+      "title": "石油之王：马克·里奇的秘密人生",
+      "cn": "已出版",
+      "cnLinks": [
+        {
+          "url": "https://www.hxph.com.cn/allBooks/2904.jhtml",
+          "label": "中文版书目 1"
+        }
+      ],
+      "pdf": [],
+      "webFull": false
+    },
+    {
+      "id": 6,
+      "en": "Material World",
+      "author": "Ed Conway",
+      "origin": "正文",
+      "originalStatus": "书目",
+      "cat": "金属与矿业",
+      "links": [
+        {
+          "label": "书目／购买入口",
+          "url": "https://www.penguin.co.uk/books/446267/material-world-by-conway-ed/9780753559178"
+        },
+        {
+          "label": "图书馆检索",
+          "url": "https://search.worldcat.org/search?q=Material%20World%20Ed%20Conway"
+        }
+      ],
+      "title": "基础材料与现代文明的出现",
+      "cn": "电子书",
+      "cnLinks": [
+        {
+          "url": "https://www.books.com.tw/products/E050190835",
+          "label": "中文数字阅读 / 书目 1"
+        },
+        {
+          "url": "https://book.douban.com/subject/38570227/",
+          "label": "中文数字阅读 / 书目 2"
+        }
+      ],
+      "pdf": [],
+      "webFull": false
+    },
+    {
+      "id": 7,
+      "en": "Oil Trading Manual: A Comprehensive Guide to the Oil Markets",
+      "author": "David Long（编）",
+      "origin": "正文",
+      "originalStatus": "机构/出版方",
+      "cat": "石油与能源",
+      "links": [
+        {
+          "label": "机构/出版方入口",
+          "url": "https://www.sciencedirect.com/book/edited-volume/9781855730748/oil-trading-manual"
+        },
+        {
+          "label": "图书馆检索",
+          "url": "https://search.worldcat.org/search?q=Oil%20Trading%20Manual%3A%20A%20Comprehensive%20Guide%20to%20the%20Oil%20Markets%20David%20Long%EF%BC%88%E7%BC%96%EF%BC%89"
+        }
+      ],
+      "title": "石油贸易手册",
+      "cn": "电子书",
+      "cnLinks": [
+        {
+          "url": "https://e.dangdang.com/touch/products/1901091986.html",
+          "label": "中文数字阅读 / 书目 1"
+        }
+      ],
+      "pdf": [],
+      "webFull": false
+    },
+    {
+      "id": 8,
+      "en": "Petroleum Refining in Nontechnical Language",
+      "author": "William L. Leffler",
+      "origin": "正文",
+      "originalStatus": "书目",
+      "cat": "石油与能源",
+      "links": [
+        {
+          "label": "书目／购买入口",
+          "url": "https://pennwellbooks.com/collections/featured/products/petroleum-refining-nontechnical-language-5th-edition-print"
+        },
+        {
+          "label": "图书馆检索",
+          "url": "https://search.worldcat.org/search?q=Petroleum%20Refining%20in%20Nontechnical%20Language%20William%20L.%20Leffler"
+        }
+      ],
+      "title": "通俗石油炼制",
+      "cn": "未核实",
+      "cnLinks": [],
+      "pdf": [],
+      "webFull": false
+    },
+    {
+      "id": 9,
+      "en": "Crude Volatility: The History and the Future of Boom-Bust Oil Prices",
+      "author": "Robert McNally",
+      "origin": "正文",
+      "originalStatus": "书目",
+      "cat": "石油与能源",
+      "links": [
+        {
+          "label": "书目／购买入口",
+          "url": "https://cup.columbia.edu/book/crude-volatility/9780231178143/"
+        },
+        {
+          "label": "JSTOR 机构阅读",
+          "url": "https://www.jstor.org/stable/10.7312/mcna17814"
+        },
+        {
+          "label": "图书馆检索",
+          "url": "https://search.worldcat.org/search?q=Crude%20Volatility%3A%20The%20History%20and%20the%20Future%20of%20Boom-Bust%20Oil%20Prices%20Robert%20McNally"
+        }
+      ],
+      "title": "原油价格波动史",
+      "cn": "未核实",
+      "cnLinks": [],
+      "pdf": [],
+      "webFull": false
+    },
+    {
+      "id": 10,
+      "en": "Commodities Demystified: A Guide to Trading and the Global Supply Chain",
+      "author": "Trafigura（托克）",
+      "origin": "正文",
+      "originalStatus": "免费 PDF",
+      "cat": "实物贸易",
+      "links": [
+        {
+          "label": "中文全本 PDF入口",
+          "url": "https://www.commoditiesdemystified.info/pdf/CommoditiesDemystified-zh.pdf"
+        },
+        {
+          "label": "英文第二版 PDF",
+          "url": "https://www.trafigura.com/media/taglwndt/2018_trafigura_commodities_demystified_guide_second_edition_english.pdf"
+        },
+        {
+          "label": "中文附录",
+          "url": "https://www.commoditiesdemystified.info/pdf/Prepayments_Demystified_CommoditiesDemystified-zh.pdf"
+        },
+        {
+          "label": "官方网站",
+          "url": "https://www.commoditiesdemystified.info/zh/downloads"
+        },
+        {
+          "label": "图书馆检索",
+          "url": "https://search.worldcat.org/search?q=Commodities%20Demystified%3A%20A%20Guide%20to%20Trading%20and%20the%20Global%20Supply%20Chain%20Trafigura%EF%BC%88%E6%89%98%E5%85%8B%EF%BC%89"
+        }
+      ],
+      "title": "揭秘大宗商品贸易",
+      "cn": "官方PDF",
+      "cnLinks": [
+        {
+          "url": "https://www.commoditiesdemystified.info/pdf/CommoditiesDemystified-zh.pdf",
+          "label": "官方中文全本 PDF"
+        },
+        {
+          "url": "https://www.commoditiesdemystified.info/pdf/Prepayments_Demystified_CommoditiesDemystified-zh.pdf",
+          "label": "官方中文附录 PDF"
+        }
+      ],
+      "pdf": [
+        {
+          "url": "https://www.commoditiesdemystified.info/pdf/CommoditiesDemystified-zh.pdf",
+          "label": "中文全本 · 官方直读",
+          "lang": "中文",
+          "permission": "原站阅读；禁止未经许可再发布"
+        },
+        {
+          "url": "https://www.commoditiesdemystified.info/pdf/Prepayments_Demystified_CommoditiesDemystified-zh.pdf",
+          "label": "中文附录 · 官方直读",
+          "lang": "中文",
+          "permission": "原站阅读；禁止未经许可再发布"
+        },
+        {
+          "url": "https://www.trafigura.com/media/taglwndt/2018_trafigura_commodities_demystified_guide_second_edition_english.pdf",
+          "label": "英文全本 · 官方直读",
+          "lang": "英文",
+          "permission": "原站阅读；禁止未经许可再发布"
+        }
+      ],
+      "webFull": false
+    },
+    {
+      "id": 11,
+      "en": "Mineral Economics and Policy",
+      "author": "John E. Tilton / Juan Ignacio Guzmán",
+      "origin": "正文",
+      "originalStatus": "PDF 试读",
+      "cat": "金属与矿业",
+      "links": [
+        {
+          "label": "PDF 试读入口",
+          "url": "https://api.pageplace.de/preview/DT0400.9781317558774_A26652448/preview-9781317558774_A26652448.pdf"
+        },
+        {
+          "label": "出版社",
+          "url": "https://www.routledge.com/Mineral-Economics-and-Policy/Tilton-Guzman/p/book/9781617260889"
+        },
+        {
+          "label": "图书馆检索",
+          "url": "https://search.worldcat.org/search?q=Mineral%20Economics%20and%20Policy%20John%20E.%20Tilton%20%2F%20Juan%20Ignacio%20Guzm%C3%A1n"
+        }
+      ],
+      "title": "矿业经济学与政策",
+      "cn": "未核实",
+      "cnLinks": [],
+      "pdf": [],
+      "webFull": false
+    },
+    {
+      "id": 12,
+      "en": "Volt Rush: The Winners and Losers in the Race to Go Green",
+      "author": "Henry Sanderson",
+      "origin": "正文",
+      "originalStatus": "书目",
+      "cat": "金属与矿业",
+      "links": [
+        {
+          "label": "书目／购买入口",
+          "url": "https://www.simonandschuster.com/books/Volt-Rush/Henry-Sanderson/9780861543755"
+        },
+        {
+          "label": "图书馆检索",
+          "url": "https://search.worldcat.org/search?q=Volt%20Rush%3A%20The%20Winners%20and%20Losers%20in%20the%20Race%20to%20Go%20Green%20Henry%20Sanderson"
+        }
+      ],
+      "title": "电池金属争夺战",
+      "cn": "未核实",
+      "cnLinks": [],
+      "pdf": [],
+      "webFull": false
+    },
+    {
+      "id": 13,
+      "en": "The Elements of Power",
+      "author": "David S. Abraham",
+      "origin": "正文",
+      "originalStatus": "书目",
+      "cat": "金属与矿业",
+      "links": [
+        {
+          "label": "书目／购买入口",
+          "url": "https://www.worldofbooks.com/products/elements-of-power-book-david-s-abraham-9780300226904"
+        },
+        {
+          "label": "图书馆检索",
+          "url": "https://search.worldcat.org/search?q=The%20Elements%20of%20Power%20David%20S.%20Abraham"
+        }
+      ],
+      "title": "决战元素周期表",
+      "cn": "已出版",
+      "cnLinks": [
+        {
+          "url": "https://book.douban.com/subject/30327385/",
+          "label": "中文版书目 1"
+        }
+      ],
+      "pdf": [],
+      "webFull": false
+    },
+    {
+      "id": 14,
+      "en": "Commodity Professionals – The People Behind the Trade",
+      "author": "Jonathan Kingsman",
+      "origin": "正文",
+      "originalStatus": "书目",
+      "cat": "农产品",
+      "links": [
+        {
+          "label": "书目／购买入口",
+          "url": "https://commodityconversations.com/wordpress2/books/"
+        },
+        {
+          "label": "图书馆检索",
+          "url": "https://search.worldcat.org/search?q=Commodity%20Professionals%20%E2%80%93%20The%20People%20Behind%20the%20Trade%20Jonathan%20Kingsman"
+        }
+      ],
+      "title": "商品贸易从业者",
+      "cn": "未核实",
+      "cnLinks": [],
+      "pdf": [],
+      "webFull": false
+    },
+    {
+      "id": 15,
+      "en": "Commodities as an Asset Class: Essays on Inflation, the Paradox of Gold and the Impact of Crypto",
+      "author": "Alan G. Futerman / Ivo A. Sarjanovic",
+      "origin": "正文",
+      "originalStatus": "机构授权",
+      "cat": "宏观与投资",
+      "links": [
+        {
+          "label": "机构授权入口",
+          "url": "https://link.springer.com/book/10.1007/978-3-031-17400-1"
+        },
+        {
+          "label": "图书馆检索",
+          "url": "https://search.worldcat.org/search?q=Commodities%20as%20an%20Asset%20Class%3A%20Essays%20on%20Inflation%2C%20the%20Paradox%20of%20Gold%20and%20the%20Impact%20of%20Crypto%20Alan%20G.%20Futerman%20%2F%20Ivo%20A.%20Sarjanovic"
+        }
+      ],
+      "title": "大宗商品作为资产类别",
+      "cn": "未核实",
+      "cnLinks": [],
+      "pdf": [],
+      "webFull": false
+    },
+    {
+      "id": 16,
+      "en": "Commodity Conversations – An Introduction to Trading Agricultural Commodities",
+      "author": "Jonathan Kingsman",
+      "origin": "系列补充",
+      "originalStatus": "书目",
+      "cat": "农产品",
+      "links": [
+        {
+          "label": "书目／购买入口",
+          "url": "https://commodityconversations.com/wordpress2/books/"
+        },
+        {
+          "label": "图书馆检索",
+          "url": "https://search.worldcat.org/search?q=Commodity%20Conversations%20%E2%80%93%20An%20Introduction%20to%20Trading%20Agricultural%20Commodities%20Jonathan%20Kingsman"
+        }
+      ],
+      "title": "农产品贸易入门",
+      "cn": "未核实",
+      "cnLinks": [],
+      "pdf": [],
+      "webFull": false
+    },
+    {
+      "id": 17,
+      "en": "Commodity Crops & The Merchants Who Trade Them",
+      "author": "Jonathan Kingsman",
+      "origin": "系列补充",
+      "originalStatus": "书目",
+      "cat": "农产品",
+      "links": [
+        {
+          "label": "书目／购买入口",
+          "url": "https://commodityconversations.com/wordpress2/books/"
+        },
+        {
+          "label": "图书馆检索",
+          "url": "https://search.worldcat.org/search?q=Commodity%20Crops%20%26%20The%20Merchants%20Who%20Trade%20Them%20Jonathan%20Kingsman"
+        }
+      ],
+      "title": "商品作物及其贸易商",
+      "cn": "未核实",
+      "cnLinks": [],
+      "pdf": [],
+      "webFull": false
+    },
+    {
+      "id": 18,
+      "en": "Out of the Shadows – The New Merchants of Grain",
+      "author": "Jonathan Kingsman",
+      "origin": "系列补充",
+      "originalStatus": "书目",
+      "cat": "农产品",
+      "links": [
+        {
+          "label": "书目／购买入口",
+          "url": "https://commodityconversations.com/wordpress2/books/"
+        },
+        {
+          "label": "图书馆检索",
+          "url": "https://search.worldcat.org/search?q=Out%20of%20the%20Shadows%20%E2%80%93%20The%20New%20Merchants%20of%20Grain%20Jonathan%20Kingsman"
+        }
+      ],
+      "title": "走出阴影：新粮商",
+      "cn": "未核实",
+      "cnLinks": [],
+      "pdf": [],
+      "webFull": false
+    },
+    {
+      "id": 19,
+      "en": "The Sugar Casino – Revisited",
+      "author": "Jonathan Kingsman",
+      "origin": "系列补充",
+      "originalStatus": "书目",
+      "cat": "农产品",
+      "links": [
+        {
+          "label": "书目／购买入口",
+          "url": "https://commodityconversations.com/wordpress2/books/"
+        },
+        {
+          "label": "图书馆检索",
+          "url": "https://search.worldcat.org/search?q=The%20Sugar%20Casino%20%E2%80%93%20Revisited%20Jonathan%20Kingsman"
+        }
+      ],
+      "title": "糖的赌场",
+      "cn": "未核实",
+      "cnLinks": [],
+      "pdf": [],
+      "webFull": false
+    },
+    {
+      "id": 20,
+      "en": "Crop to Cup – Conversations over Coffee",
+      "author": "Jonathan Kingsman",
+      "origin": "系列补充",
+      "originalStatus": "书目",
+      "cat": "农产品",
+      "links": [
+        {
+          "label": "书目／购买入口",
+          "url": "https://commodityconversations.com/wordpress2/books/"
+        },
+        {
+          "label": "图书馆检索",
+          "url": "https://search.worldcat.org/search?q=Crop%20to%20Cup%20%E2%80%93%20Conversations%20over%20Coffee%20Jonathan%20Kingsman"
+        }
+      ],
+      "title": "从作物到杯中：咖啡",
+      "cn": "未核实",
+      "cnLinks": [],
+      "pdf": [],
+      "webFull": false
+    },
+    {
+      "id": 21,
+      "en": "Merchants of Grain",
+      "author": "Dan Morgan",
+      "origin": "评论",
+      "originalStatus": "书目",
+      "cat": "农产品",
+      "links": [
+        {
+          "label": "书目／购买入口",
+          "url": "https://books.google.com/books?q=Merchants%20of%20Grain%20Dan%20Morgan"
+        },
+        {
+          "label": "图书馆检索",
+          "url": "https://search.worldcat.org/search?q=Merchants%20of%20Grain%20Dan%20Morgan"
+        }
+      ],
+      "title": "粮食巨人：一件比石油更强大的武器",
+      "cn": "已出版",
+      "cnLinks": [
+        {
+          "url": "https://ci.nii.ac.jp/ncid/BA81140451?l=en",
+          "label": "中文版书目 1"
+        }
+      ],
+      "pdf": [],
+      "webFull": false
+    },
+    {
+      "id": 22,
+      "en": "Metal Men: Marc Rich and the $10 Billion Scam",
+      "author": "A. Craig Copetas",
+      "origin": "评论",
+      "originalStatus": "书目",
+      "cat": "金属与矿业",
+      "links": [
+        {
+          "label": "书目／购买入口",
+          "url": "https://books.google.com/books?q=Metal%20Men%3A%20Marc%20Rich%20and%20the%20%2410%20Billion%20Scam%20A.%20Craig%20Copetas"
+        },
+        {
+          "label": "图书馆检索",
+          "url": "https://search.worldcat.org/search?q=Metal%20Men%3A%20Marc%20Rich%20and%20the%20%2410%20Billion%20Scam%20A.%20Craig%20Copetas"
+        }
+      ],
+      "title": "金属商人",
+      "cn": "未核实",
+      "cnLinks": [],
+      "pdf": [],
+      "webFull": false
+    },
+    {
+      "id": 23,
+      "en": "Private Empire: ExxonMobil and American Power",
+      "author": "Steve Coll",
+      "origin": "评论",
+      "originalStatus": "书目",
+      "cat": "产业史与地缘",
+      "links": [
+        {
+          "label": "书目／购买入口",
+          "url": "https://books.google.com/books?q=Private%20Empire%3A%20ExxonMobil%20and%20American%20Power%20Steve%20Coll"
+        },
+        {
+          "label": "图书馆检索",
+          "url": "https://search.worldcat.org/search?q=Private%20Empire%3A%20ExxonMobil%20and%20American%20Power%20Steve%20Coll"
+        }
+      ],
+      "title": "石油即政治：埃克森美孚石油公司与美国权力",
+      "cn": "已出版",
+      "cnLinks": [
+        {
+          "url": "https://search.megbook.com.hk/mall/detail.jsp?proID=3021625",
+          "label": "中文版书目 1"
+        }
+      ],
+      "pdf": [],
+      "webFull": false
+    },
+    {
+      "id": 24,
+      "en": "Option Volatility and Pricing: Advanced Trading Strategies and Techniques",
+      "author": "Sheldon Natenberg",
+      "origin": "评论",
+      "originalStatus": "书目",
+      "cat": "期权与风险",
+      "links": [
+        {
+          "label": "书目／购买入口",
+          "url": "https://www.mheducation.com/highered/mhp/product/option-volatility-pricing-advanced-trading-strategies-techniques-2nd-edition.html"
+        },
+        {
+          "label": "图书馆检索",
+          "url": "https://search.worldcat.org/search?q=Option%20Volatility%20and%20Pricing%3A%20Advanced%20Trading%20Strategies%20and%20Techniques%20Sheldon%20Natenberg"
+        }
+      ],
+      "title": "期权波动率与定价：高级交易策略与技巧",
+      "cn": "电子书",
+      "cnLinks": [
+        {
+          "url": "https://ebooks.cmpbook.com/detail?id=24130",
+          "label": "中文数字阅读 / 书目 1"
+        },
+        {
+          "url": "https://e.dangdang.com/touch/products/1900431453.html",
+          "label": "中文数字阅读 / 书目 2"
+        }
+      ],
+      "pdf": [],
+      "webFull": false
+    },
+    {
+      "id": 25,
+      "en": "Physical Grain Trading: Core Concepts and Real-World Scenarios",
+      "author": "Chris DeLong / Andrew McKenzie / Thomas Meierotto",
+      "origin": "评论",
+      "originalStatus": "机构授权",
+      "cat": "农产品",
+      "links": [
+        {
+          "label": "机构授权入口",
+          "url": "https://link.springer.com/book/10.1007/978-3-031-83975-7"
+        },
+        {
+          "label": "图书馆检索",
+          "url": "https://search.worldcat.org/search?q=Physical%20Grain%20Trading%3A%20Core%20Concepts%20and%20Real-World%20Scenarios%20Chris%20DeLong%20%2F%20Andrew%20McKenzie%20%2F%20Thomas%20Meierotto"
+        }
+      ],
+      "title": "粮食现货交易",
+      "cn": "未核实",
+      "cnLinks": [],
+      "pdf": [],
+      "webFull": false
+    },
+    {
+      "id": 26,
+      "en": "Valuation and Risk Management in Energy Markets",
+      "author": "Glen Swindle",
+      "origin": "评论",
+      "originalStatus": "PDF 前言",
+      "cat": "期权与风险",
+      "links": [
+        {
+          "label": "PDF 前言入口",
+          "url": "https://assets.cambridge.org/97811070/36840/frontmatter/9781107036840_frontmatter.pdf"
+        },
+        {
+          "label": "出版社",
+          "url": "https://www.cambridge.org/core/books/valuation-and-risk-management-in-energy-markets/2023594937C63BD48803E9DDECBC4CDB"
+        },
+        {
+          "label": "图书馆检索",
+          "url": "https://search.worldcat.org/search?q=Valuation%20and%20Risk%20Management%20in%20Energy%20Markets%20Glen%20Swindle"
+        }
+      ],
+      "title": "能源市场估值与风险管理",
+      "cn": "未核实",
+      "cnLinks": [],
+      "pdf": [],
+      "webFull": false
+    },
+    {
+      "id": 27,
+      "en": "Trump: The Art of the Deal",
+      "author": "Donald Trump / Tony Schwartz",
+      "origin": "评论",
+      "originalStatus": "书目",
+      "cat": "宏观与投资",
+      "links": [
+        {
+          "label": "书目／购买入口",
+          "url": "https://books.google.com/books?q=Trump%3A%20The%20Art%20of%20the%20Deal%20Donald%20Trump%20%2F%20Tony%20Schwartz"
+        },
+        {
+          "label": "图书馆检索",
+          "url": "https://search.worldcat.org/search?q=Trump%3A%20The%20Art%20of%20the%20Deal%20Donald%20Trump%20%2F%20Tony%20Schwartz"
+        }
+      ],
+      "title": "特朗普自传／川普：交易的艺术",
+      "cn": "电子书",
+      "cnLinks": [
+        {
+          "url": "https://www.books.com.tw/products/E050296712",
+          "label": "中文数字阅读 / 书目 1"
+        },
+        {
+          "url": "https://cathay.ebook.hyread.com.tw/bookDetail.jsp?id=474230",
+          "label": "中文数字阅读 / 书目 2"
+        }
+      ],
+      "pdf": [],
+      "webFull": false
+    },
+    {
+      "id": 28,
+      "en": "Gold Wars: The Battle Against Sound Money as Seen from a Swiss Perspective",
+      "author": "Ferdinand Lips",
+      "origin": "评论",
+      "originalStatus": "书目",
+      "cat": "宏观与投资",
+      "links": [
+        {
+          "label": "书目／购买入口",
+          "url": "https://books.google.com/books/about/Gold_Wars.html?id=tewKAAAACAAJ"
+        },
+        {
+          "label": "图书馆检索",
+          "url": "https://search.worldcat.org/search?q=Gold%20Wars%3A%20The%20Battle%20Against%20Sound%20Money%20as%20Seen%20from%20a%20Swiss%20Perspective%20Ferdinand%20Lips"
+        }
+      ],
+      "title": "货币战争：黄金篇",
+      "cn": "已出版",
+      "cnLinks": [
+        {
+          "url": "https://dp2003.com/dp2OPAC/book.aspx?BiblioRecPath=%E4%B8%AD%E6%96%87%E5%9B%BE%E4%B9%A6%2F8060",
+          "label": "中文版书目 1"
+        }
+      ],
+      "pdf": [],
+      "webFull": false
+    },
+    {
+      "id": 29,
+      "en": "Reminiscences of a Stock Operator",
+      "author": "Edwin Lefèvre",
+      "origin": "评论候选",
+      "originalStatus": "公版全文 PDF",
+      "cat": "宏观与投资",
+      "links": [
+        {
+          "label": "公版全文 PDF入口",
+          "url": "https://upload.wikimedia.org/wikipedia/commons/d/db/Reminiscences_of_a_Stock_Operator.pdf"
+        },
+        {
+          "label": "免费网页全文",
+          "url": "https://www.gutenberg.org/ebooks/60979"
+        },
+        {
+          "label": "图书馆检索",
+          "url": "https://search.worldcat.org/search?q=Reminiscences%20of%20a%20Stock%20Operator%20Edwin%20Lef%C3%A8vre"
+        }
+      ],
+      "title": "股票作手回忆录",
+      "cn": "电子书",
+      "cnLinks": [
+        {
+          "url": "https://read.douban.com/ebook/310940057/",
+          "label": "中文数字阅读 / 书目 1"
+        },
+        {
+          "url": "https://read.douban.com/ebook/355902015/",
+          "label": "中文数字阅读 / 书目 2"
+        }
+      ],
+      "pdf": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/d/db/Reminiscences_of_a_Stock_Operator.pdf",
+          "label": "1923 年公版英文扫描件",
+          "lang": "英文",
+          "permission": "美国公版；中文现代译本仍需授权",
+          "license": "https://commons.wikimedia.org/wiki/File:Reminiscences_of_a_Stock_Operator.pdf"
+        }
+      ],
+      "webFull": true
+    },
+    {
+      "id": 30,
+      "en": "The Physical Trade: A Definitive Guide to Physical Commodity Trading",
+      "author": "Samuel Basi",
+      "origin": "评论",
+      "originalStatus": "书目",
+      "cat": "实物贸易",
+      "links": [
+        {
+          "label": "书目／购买入口",
+          "url": "https://store.pothi.com/book/samuel-basi-physical-trade-definitive-guide-physical-commodity-trading/"
+        },
+        {
+          "label": "作者访谈",
+          "url": "https://commodityc.substack.com/p/a-conversation-with-samuel-basi"
+        },
+        {
+          "label": "图书馆检索",
+          "url": "https://search.worldcat.org/search?q=The%20Physical%20Trade%3A%20A%20Definitive%20Guide%20to%20Physical%20Commodity%20Trading%20Samuel%20Basi"
+        }
+      ],
+      "title": "实物商品交易指南",
+      "cn": "未核实",
+      "cnLinks": [],
+      "pdf": [],
+      "webFull": false
+    },
+    {
+      "id": 31,
+      "en": "Mastering the Grain Markets",
+      "author": "Elaine Kub",
+      "origin": "评论",
+      "originalStatus": "书目",
+      "cat": "农产品",
+      "links": [
+        {
+          "label": "书目／购买入口",
+          "url": "https://books.google.com/books?q=Mastering%20the%20Grain%20Markets%20Elaine%20Kub"
+        },
+        {
+          "label": "图书馆检索",
+          "url": "https://search.worldcat.org/search?q=Mastering%20the%20Grain%20Markets%20Elaine%20Kub"
+        }
+      ],
+      "title": "掌握谷物市场",
+      "cn": "未核实",
+      "cnLinks": [],
+      "pdf": [],
+      "webFull": false
+    },
+    {
+      "id": 32,
+      "en": "More and More and More: An All-Consuming History of Energy",
+      "author": "Jean-Baptiste Fressoz",
+      "origin": "评论",
+      "originalStatus": "书目",
+      "cat": "产业史与地缘",
+      "links": [
+        {
+          "label": "书目／购买入口",
+          "url": "https://books.apple.com/us/book/more-and-more-and-more/id6737802348"
+        },
+        {
+          "label": "图书馆检索",
+          "url": "https://search.worldcat.org/search?q=More%20and%20More%20and%20More%3A%20An%20All-Consuming%20History%20of%20Energy%20Jean-Baptiste%20Fressoz"
+        }
+      ],
+      "title": "能源消费史",
+      "cn": "未核实",
+      "cnLinks": [],
+      "pdf": [],
+      "webFull": false
+    },
+    {
+      "id": 33,
+      "en": "Trading and Price Discovery for Crude Oils: Growth and Development of International Oil Markets",
+      "author": "Adi Imsirovic",
+      "origin": "评论",
+      "originalStatus": "机构授权",
+      "cat": "石油与能源",
+      "links": [
+        {
+          "label": "机构授权入口",
+          "url": "https://link.springer.com/book/10.1007/978-3-030-71718-6"
+        },
+        {
+          "label": "图书馆检索",
+          "url": "https://search.worldcat.org/search?q=Trading%20and%20Price%20Discovery%20for%20Crude%20Oils%3A%20Growth%20and%20Development%20of%20International%20Oil%20Markets%20Adi%20Imsirovic"
+        }
+      ],
+      "title": "原油交易与价格发现",
+      "cn": "未核实",
+      "cnLinks": [],
+      "pdf": [],
+      "webFull": false
+    },
+    {
+      "id": 34,
+      "en": "Understanding Risk Management and Hedging in Oil Trading",
+      "author": "Chris Heilpern",
+      "origin": "评论",
+      "originalStatus": "机构授权",
+      "cat": "期权与风险",
+      "links": [
+        {
+          "label": "机构授权入口",
+          "url": "https://link.springer.com/book/10.1007/978-3-031-44465-4"
+        },
+        {
+          "label": "图书馆检索",
+          "url": "https://search.worldcat.org/search?q=Understanding%20Risk%20Management%20and%20Hedging%20in%20Oil%20Trading%20Chris%20Heilpern"
+        }
+      ],
+      "title": "石油交易风险管理与套期保值",
+      "cn": "未核实",
+      "cnLinks": [],
+      "pdf": [],
+      "webFull": false
+    },
+    {
+      "id": 35,
+      "en": "A Thousand Barrels a Second",
+      "author": "Peter Tertzakian",
+      "origin": "评论",
+      "originalStatus": "书目",
+      "cat": "产业史与地缘",
+      "links": [
+        {
+          "label": "书目／购买入口",
+          "url": "https://books.google.com/books?q=A%20Thousand%20Barrels%20a%20Second%20Peter%20Tertzakian"
+        },
+        {
+          "label": "图书馆检索",
+          "url": "https://search.worldcat.org/search?q=A%20Thousand%20Barrels%20a%20Second%20Peter%20Tertzakian"
+        }
+      ],
+      "title": "每秒一千桶",
+      "cn": "未核实",
+      "cnLinks": [],
+      "pdf": [],
+      "webFull": false
+    },
+    {
+      "id": 36,
+      "en": "Trade World: The Ties That Bound Our Past and Could Unravel Our Future",
+      "author": "Ed Conway",
+      "origin": "评论",
+      "originalStatus": "书目",
+      "cat": "产业史与地缘",
+      "links": [
+        {
+          "label": "书目／购买入口",
+          "url": "https://www.penguin.co.uk/books/476890/trade-world-by-conway-ed/9780753562277"
+        },
+        {
+          "label": "图书馆检索",
+          "url": "https://search.worldcat.org/search?q=Trade%20World%3A%20The%20Ties%20That%20Bound%20Our%20Past%20and%20Could%20Unravel%20Our%20Future%20Ed%20Conway"
+        }
+      ],
+      "title": "贸易世界",
+      "cn": "未核实",
+      "cnLinks": [],
+      "pdf": [],
+      "webFull": false
+    },
+    {
+      "id": 37,
+      "en": "The Rivers of Money: Social and Economic History of Modern Oil Trading",
+      "author": "Adi Imsirovic / Colin Bryce",
+      "origin": "作者补充",
+      "originalStatus": "机构授权",
+      "cat": "石油与能源",
+      "links": [
+        {
+          "label": "机构授权入口",
+          "url": "https://link.springer.com/book/10.1007/978-3-031-91806-3"
+        },
+        {
+          "label": "图书馆检索",
+          "url": "https://search.worldcat.org/search?q=The%20Rivers%20of%20Money%3A%20Social%20and%20Economic%20History%20of%20Modern%20Oil%20Trading%20Adi%20Imsirovic%20%2F%20Colin%20Bryce"
+        }
+      ],
+      "title": "金钱之河：现代石油交易史",
+      "cn": "未核实",
+      "cnLinks": [],
+      "pdf": [],
+      "webFull": false
+    },
+    {
+      "id": 38,
+      "en": "International Oil Markets in the Age of Climate Change",
+      "author": "Adi Imsirovic",
+      "origin": "作者补充",
+      "originalStatus": "机构授权",
+      "cat": "石油与能源",
+      "links": [
+        {
+          "label": "机构授权入口",
+          "url": "https://link.springer.com/book/10.1007/978-3-031-60990-9"
+        },
+        {
+          "label": "图书馆检索",
+          "url": "https://search.worldcat.org/search?q=International%20Oil%20Markets%20in%20the%20Age%20of%20Climate%20Change%20Adi%20Imsirovic"
+        }
+      ],
+      "title": "气候变化时代的国际石油市场",
+      "cn": "未核实",
+      "cnLinks": [],
+      "pdf": [],
+      "webFull": false
+    },
+    {
+      "id": 39,
+      "en": "Brent Crude Oil: Genesis and Development of the World’s Most Important Oil Benchmark",
+      "author": "Adi Imsirovic（编）",
+      "origin": "作者补充",
+      "originalStatus": "书目",
+      "cat": "石油与能源",
+      "links": [
+        {
+          "label": "书目／购买入口",
+          "url": "https://link.springer.com/book/10.1007/978-3-031-28232-4"
+        },
+        {
+          "label": "图书馆检索",
+          "url": "https://search.worldcat.org/search?q=Brent%20Crude%20Oil%3A%20Genesis%20and%20Development%20of%20the%20World%E2%80%99s%20Most%20Important%20Oil%20Benchmark%20Adi%20Imsirovic%EF%BC%88%E7%BC%96%EF%BC%89"
+        }
+      ],
+      "title": "布伦特原油基准的形成与发展",
+      "cn": "未核实",
+      "cnLinks": [],
+      "pdf": [],
+      "webFull": false
+    },
+    {
+      "id": 40,
+      "en": "NatGas 101",
+      "author": "Morgan Downey",
+      "origin": "作者补充",
+      "originalStatus": "免费网页全文",
+      "cat": "石油与能源",
+      "links": [
+        {
+          "label": "免费网页全文入口",
+          "url": "https://natgas101.morgandowney.com/"
+        },
+        {
+          "label": "图书馆检索",
+          "url": "https://search.worldcat.org/search?q=NatGas%20101%20Morgan%20Downey"
+        }
+      ],
+      "title": "天然气市场入门",
+      "cn": "未核实",
+      "cnLinks": [],
+      "pdf": [],
+      "webFull": true
+    },
+    {
+      "id": 41,
+      "en": "Power 101",
+      "author": "Morgan Downey",
+      "origin": "作者补充",
+      "originalStatus": "免费网页全文",
+      "cat": "石油与能源",
+      "links": [
+        {
+          "label": "免费网页全文入口",
+          "url": "https://power101.morgandowney.com/"
+        },
+        {
+          "label": "图书馆检索",
+          "url": "https://search.worldcat.org/search?q=Power%20101%20Morgan%20Downey"
+        }
+      ],
+      "title": "电力市场入门",
+      "cn": "未核实",
+      "cnLinks": [],
+      "pdf": [],
+      "webFull": true
+    },
+    {
+      "id": 42,
+      "en": "Commodities 101",
+      "author": "Morgan Downey",
+      "origin": "作者补充",
+      "originalStatus": "免费网页全文",
+      "cat": "实物贸易",
+      "links": [
+        {
+          "label": "免费网页全文入口",
+          "url": "https://commodities101.morgandowney.com/"
+        },
+        {
+          "label": "图书馆检索",
+          "url": "https://search.worldcat.org/search?q=Commodities%20101%20Morgan%20Downey"
+        }
+      ],
+      "title": "大宗商品入门",
+      "cn": "未核实",
+      "cnLinks": [],
+      "pdf": [],
+      "webFull": true
+    },
+    {
+      "id": 43,
+      "en": "An Investor Guide To Commodities",
+      "author": "Deutsche Bank",
+      "origin": "评论候选",
+      "originalStatus": "公开 PDF",
+      "cat": "宏观与投资",
+      "links": [
+        {
+          "label": "公开 PDF入口",
+          "url": "https://people.duke.edu/~charvey/Teaching/BA453_2006/DB_An_investors_guide.pdf"
+        },
+        {
+          "label": "图书馆检索",
+          "url": "https://search.worldcat.org/search?q=An%20Investor%20Guide%20To%20Commodities%20Deutsche%20Bank"
+        }
+      ],
+      "title": "投资者商品指南",
+      "cn": "未核实",
+      "cnLinks": [],
+      "pdf": [
+        {
+          "url": "https://people.duke.edu/~charvey/Teaching/BA453_2006/DB_An_investors_guide.pdf",
+          "label": "公开英文 PDF · 原站",
+          "lang": "英文",
+          "permission": "未核实再分发权，原站阅读"
+        }
+      ],
+      "webFull": false
+    },
+    {
+      "id": 44,
+      "en": "Cargill: Trading the World’s Grain",
+      "author": "Wayne G. Broehl Jr.",
+      "origin": "评论候选",
+      "originalStatus": "书目",
+      "cat": "农产品",
+      "links": [
+        {
+          "label": "书目／购买入口",
+          "url": "https://www.minneapolisfed.org/article/1992/cargill-trading-the-worlds-grain"
+        },
+        {
+          "label": "图书馆检索",
+          "url": "https://search.worldcat.org/search?q=Cargill%3A%20Trading%20the%20World%E2%80%99s%20Grain%20Wayne%20G.%20Broehl%20Jr."
+        }
+      ],
+      "title": "嘉吉：全球粮食贸易史",
+      "cn": "未核实",
+      "cnLinks": [],
+      "pdf": [],
+      "webFull": false
+    },
+    {
+      "id": 45,
+      "en": "Cargill: From Commodities to Customers",
+      "author": "Wayne G. Broehl Jr.",
+      "origin": "评论候选",
+      "originalStatus": "书目",
+      "cat": "农产品",
+      "links": [
+        {
+          "label": "书目／购买入口",
+          "url": "https://brandeisuniversitypress.com/title/cargill-from-commodities-to-customers/"
+        },
+        {
+          "label": "图书馆检索",
+          "url": "https://search.worldcat.org/search?q=Cargill%3A%20From%20Commodities%20to%20Customers%20Wayne%20G.%20Broehl%20Jr."
+        }
+      ],
+      "title": "嘉吉：从商品到客户",
+      "cn": "未核实",
+      "cnLinks": [],
+      "pdf": [],
+      "webFull": false
+    }
+  ]
+}
