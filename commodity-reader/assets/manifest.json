@@ -1,6 +1,18 @@
 {
   "version": 1,
-  "updated": "2027-01-01",
-  "assets": [],
-  "note": "只有实际下载、验证并提交的授权或公版PDF才列入assets。空清单不代表全文已归档。"
+  "updated": "2026-12-31T16:50:26.831724+00:00",
+  "assets": [
+    {
+      "bookId": 29,
+      "path": "assets/reminiscences-of-a-stock-operator-1923-en.pdf",
+      "lang": "英文",
+      "status": "verified",
+      "source": "https://upload.wikimedia.org/wikipedia/commons/d/db/Reminiscences_of_a_Stock_Operator.pdf",
+      "license": "Public domain (1923 US original edition)",
+      "licenseSource": "https://commons.wikimedia.org/wiki/File:Reminiscences_of_a_Stock_Operator.pdf",
+      "pages": 328,
+      "bytes": 16666837,
+      "sha256": "6c650c031b8675d278496fe861547aceb781e7d5b6b058928efa7bfda0149e9f"
+    }
+  ]
 }
